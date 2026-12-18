@@ -1,15 +1,15 @@
 {
-  "tag_name": "v1.0.1",
-  "published_at": "2026-12-18T01:56:44Z",
-  "body": "BTube: new name and logo, ad-blocking fixed",
+  "tag_name": "v1.0.2",
+  "published_at": "2026-12-18T03:10:40Z",
+  "body": "Sign in with your BTube account: scan the QR code with your phone or type your username and password.",
   "assets": [
     {
       "name": "btube-arm64.apk",
-      "browser_download_url": "https://btube-media.b-cdn.net/apk/btube-tv-1.0.1.apk"
+      "browser_download_url": "https://btube-media.b-cdn.net/apk/btube-tv-1.0.2.apk"
     },
     {
       "name": "btube-arm.apk",
-      "browser_download_url": "https://btube-media.b-cdn.net/apk/btube-tv-1.0.1.apk"
+      "browser_download_url": "https://btube-media.b-cdn.net/apk/btube-tv-1.0.2.apk"
     }
   ]
 }
